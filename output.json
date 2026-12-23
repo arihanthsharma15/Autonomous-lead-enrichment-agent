@@ -1,0 +1,145 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "ok",
+    "data": {
+      "company_overview": "Postman provides an API platform that enables building, testing, and managing APIs. It serves developers and organizations that create and consume APIs.",
+      "target_audience": "Developers, API teams, and enterprises building or consuming APIs",
+      "contact_emails": [
+        "accommodations@postman.com",
+        "help@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com"
+      ],
+      "key_people": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO/Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+          "employer": "Postman"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "CTO/Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+          "employer": "Postman"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Product Architect/Co-Founder",
+          "linkedin_url": "https://linkedin.com/in/abhijitkane",
+          "employer": "Postman"
+        }
+      ],
+      "confidence": 0.95
+    },
+    "founders_from_search": [],
+    "unverified_people": [],
+    "pages_scraped": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/careers/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/customer-stories/",
+      "https://www.postman.com/company/press-media/",
+      "https://www.postman.com/company/contact-sales/"
+    ],
+    "errors": [],
+    "usage": {
+      "input_tokens": 10848,
+      "output_tokens": 2429,
+      "estimated_cost_usd": 0.005304
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "status": "ok",
+    "data": {
+      "company_overview": "Supabase provides a Postgres-based backend platform with authentication, storage, realtime, edge functions and vector search for developers building web, mobile and AI applications. It targets developers, startups and enterprise innovation teams that need scalable, open-source infrastructure.",
+      "target_audience": "Developers, startups, and enterprise innovation teams building web, mobile and AI applications",
+      "contact_emails": [
+        "abuse@supabase.com",
+        "help-events@supabase.com",
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "security@supabase.com"
+      ],
+      "key_people": [],
+      "confidence": 0.67
+    },
+    "founders_from_search": [
+      {
+        "name": "Paul Copplestone",
+        "role": "CEO & Co-Founder",
+        "linkedin_url": "https://linkedin.com/in/paulcopplestone"
+      },
+      {
+        "name": "Ant Wilson",
+        "role": "Co-Founder & CTO",
+        "linkedin_url": "https://linkedin.com/in/ant-wilson-46179937"
+      }
+    ],
+    "unverified_people": [],
+    "pages_scraped": [
+      "https://supabase.com/",
+      "https://supabase.com/solutions/innovation-teams",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/customers",
+      "https://supabase.com/open-source/contributing/supasquad"
+    ],
+    "errors": [],
+    "usage": {
+      "input_tokens": 8130,
+      "output_tokens": 1806,
+      "estimated_cost_usd": 0.003965
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "ok",
+    "data": {
+      "company_overview": "Vapi provides a platform for building, deploying, and managing voice AI agents. It serves enterprises, developers, and product teams that need scalable voice automation solutions.",
+      "target_audience": "Enterprises, developers, and product teams building voice AI agents for customer support, lead qualification, appointment scheduling, and other use cases.",
+      "contact_emails": [],
+      "key_people": [
+        {
+          "name": "Jeff Liu",
+          "role": "SVP of Engineering",
+          "linkedin_url": null,
+          "employer": "Vapi"
+        }
+      ],
+      "confidence": 0.67
+    },
+    "founders_from_search": [
+      {
+        "name": "Jordan Dearsley",
+        "role": "Founder, CEO",
+        "linkedin_url": null
+      },
+      {
+        "name": "Nikhil Gupta",
+        "role": "Founder, CTO",
+        "linkedin_url": null
+      }
+    ],
+    "unverified_people": [],
+    "pages_scraped": [
+      "https://vapi.ai/",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/customers",
+      "https://vapi.ai/sales",
+      "https://vapi.ai/platform",
+      "https://vapi.ai/blog",
+      "https://vapi.ai/careers",
+      "https://vapi.ai/partnerships"
+    ],
+    "errors": [],
+    "usage": {
+      "input_tokens": 9127,
+      "output_tokens": 1809,
+      "estimated_cost_usd": 0.004297
+    }
+  }
+]

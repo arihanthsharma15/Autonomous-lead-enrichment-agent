@@ -1,0 +1,92 @@
+[
+  {
+    "domain": "simpragma.com",
+    "status": "ok",
+    "data": {
+      "company_overview": "Simpragma provides custom software solutions, including full\u2011stack applications, cloud engineering, and AI\u2011driven bots, to enterprises. It serves businesses that need to modernize customer service and automate operations.",
+      "target_audience": "Enterprises and organizations seeking digital transformation, customer\u2011service automation, and cloud\u2011native software solutions.",
+      "contact_emails": [
+        "contact@simpragma.com"
+      ],
+      "key_people": [
+        {
+          "name": "Ankush Deshpande",
+          "role": "Founder & CEO",
+          "linkedin_url": "https://www.linkedin.com/in/ankush-deshpande-38b2a02/",
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Manjunath Hanasi",
+          "role": "Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/hanasim/",
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Harsha Shetty",
+          "role": "CFO",
+          "linkedin_url": "https://www.linkedin.com/in/harsha-shetty-0bb91118",
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Rishi Acharya",
+          "role": "Advisor",
+          "linkedin_url": null,
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Rohit K S",
+          "role": "Business Engagement",
+          "linkedin_url": "https://www.linkedin.com/in/rohit-sastry-34b04163/",
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Venu S",
+          "role": "Human Relationship",
+          "linkedin_url": "https://www.linkedin.com/in/venu-kishu/",
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Naveen R",
+          "role": "Learning & Development",
+          "linkedin_url": "https://www.linkedin.com/in/nav-r/",
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Sharanu T",
+          "role": "Tech Expert",
+          "linkedin_url": null,
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Hasibul M",
+          "role": "Python Lead",
+          "linkedin_url": "https://www.linkedin.com/in/hasibulmondal/",
+          "employer": "Simpragma"
+        },
+        {
+          "name": "Ranjitha G",
+          "role": "Java Lead",
+          "linkedin_url": "https://www.linkedin.com/in/ranjitha-g-a6327b47/",
+          "employer": "Simpragma"
+        }
+      ],
+      "confidence": 0.96
+    },
+    "founders_from_search": [],
+    "unverified_people": [],
+    "pages_scraped": [
+      "https://simpragma.com/",
+      "https://simpragma.com/about",
+      "https://simpragma.com/about/team",
+      "https://simpragma.com/services/fullstack-applications",
+      "https://simpragma.com/solutions/lead-generation",
+      "https://simpragma.com/blog/"
+    ],
+    "errors": [],
+    "usage": {
+      "input_tokens": 5715,
+      "output_tokens": 1720,
+      "estimated_cost_usd": 0.003106
+    }
+  }
+]

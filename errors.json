@@ -1,0 +1,74 @@
+[
+  {
+    "domain": "thisdomaindoesnotexist12345.com",
+    "status": "failed",
+    "data": null,
+    "founders_from_search": [],
+    "unverified_people": [],
+    "pages_scraped": [],
+    "errors": [
+      "https://thisdomaindoesnotexist12345.com/: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://thisdomaindoesnotexist12345.com/",
+      "https://thisdomaindoesnotexist12345.com/about: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://thisdomaindoesnotexist12345.com/about",
+      "https://thisdomaindoesnotexist12345.com/company: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://thisdomaindoesnotexist12345.com/company",
+      "https://thisdomaindoesnotexist12345.com/team: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://thisdomaindoesnotexist12345.com/team",
+      "https://thisdomaindoesnotexist12345.com/contact: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://thisdomaindoesnotexist12345.com/contact",
+      "https://thisdomaindoesnotexist12345.com/pricing: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://thisdomaindoesnotexist12345.com/pricing",
+      "no pages could be retrieved"
+    ],
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "domain": "g2.com",
+    "status": "failed",
+    "data": null,
+    "founders_from_search": [],
+    "unverified_people": [],
+    "pages_scraped": [
+      "https://company.g2.com/about",
+      "https://www.g2.com/solutions",
+      "https://www.g2.com/case-studies",
+      "https://www.g2.com/contact/request-a-demo"
+    ],
+    "errors": [
+      "https://g2.com/: blocked (HTTP 403)",
+      "https://g2.com/company: HTTP 404",
+      "https://g2.com/team: HTTP 404",
+      "https://g2.com/contact: HTTP 404",
+      "https://g2.com/pricing: HTTP 404",
+      "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k7fa6ewqfaya63z7a11qw2xk` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196761, Requested 4101. Please try again in 6m12.383999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    ],
+    "usage": {
+      "input_tokens": 2321,
+      "output_tokens": 980,
+      "estimated_cost_usd": 0.001462
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "status": "failed",
+    "data": null,
+    "founders_from_search": [],
+    "unverified_people": [],
+    "pages_scraped": [
+      "https://supabase.com/",
+      "https://supabase.com/solutions/innovation-teams",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/customers",
+      "https://supabase.com/open-source/contributing/supasquad",
+      "https://supabase.com/contact/sales"
+    ],
+    "errors": [
+      "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k7fa6ewqfaya63z7a11qw2xk` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199237, Requested 4059. Please try again in 23m43.872s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    ],
+    "usage": {
+      "input_tokens": 2205,
+      "output_tokens": 888,
+      "estimated_cost_usd": 0.001359
+    }
+  }
+]
