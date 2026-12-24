@@ -81,6 +81,17 @@ The confidence score is a heuristic: the average of the model's own score and th
 - LLM rate limits are retried with backoff.
 - Results are saved after every domain.
 
+### Getting API keys
+
+1. **Groq (required):** sign in at https://console.groq.com/keys, click **Create API Key** and copy it.
+2. **Tavily (optional):** sign in at https://tavily.com and copy the API key from your dashboard.
+3. Open `.env` and paste each key after the `=`, without quotes or spaces:
+
+       GROQ_API_KEY=your_groq_key
+       TAVILY_API_KEY=your_tavily_key
+
+The free Groq tier has a daily token limit. If you hit it, wait or set `LLM_MODEL=openai/gpt-oss-20b` in `.env`.
+
 ## Limitations
 
 - Results can vary between runs.
